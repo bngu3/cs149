@@ -1,0 +1,46 @@
+    1  wget https://www.apuebook.com/src.3e.tar.gz
+    2  wget http://www.apuebook.com/src.3e.tar.gz
+    3  gunzip src.3e.tar.gz
+    4  tar xvf src.3e.tar
+    5  cd apue.3e
+    6  cd proc
+    7  make all
+    8  ./fork1
+    9  ./fork2
+   10  ls
+   11  cd test1.c
+   12  cd test1
+   13  nano test1.c
+   14  make all
+   15  ./test1
+   16  nano test1.c
+   17  history > cmds.log
+   18  cat cmds.log
+   19  ls
+   20  cd ..
+   21  ls
+   22  cd ..
+   23  ls
+   24  cd apue.3e
+   25  ls
+   26  cd lib
+   27  ls
+   28  cd ..
+   29  cd..
+   30  sudo apt-get update
+   31  [200~sudo apt-get install git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu nano wget~
+   32  sudo apt-get install git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu nano wget
+   33  sudo apt-get update
+   34  sudo apt-get install git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu nano wget
+   35  sudo apt-get install git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu 
+   36  sudo systemctl stop unattended-upgrades
+   37  sudo killall apt apt-get
+   38  sudo apt-get update
+   39  sudo apt-get install git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu 
+   40  cd ~
+   41  git clone https://github.com/bngu3/cs149.git
+   42  cd cs149
+   43  mkdir WS_bonus
+   44  cd WS_bonus
+   45  wget -O out.pdf https://tinyurl.com/yy94jltt
+   46  history > cmds.log
