@@ -1,0 +1,92 @@
+    1  wget https://www.apuebook.com/src.3e.tar.gz
+    2  wget http://www.apuebook.com/src.3e.tar.gz
+    3  gunzip src.3e.tar.gz
+    4  tar xvf src.3e.tar
+    5  cd apue.3e
+    6  cd proc
+    7  make all
+    8  ./fork1
+    9  ./fork2
+   10  ls
+   11  cd test1.c
+   12  cd test1
+   13  nano test1.c
+   14  make all
+   15  ./test1
+   16  nano test1.c
+   17  history > cmds.log
+   18  cat cmds.log
+   19  ls
+   20  cd ..
+   21  ls
+   22  cd ..
+   23  ls
+   24  cd apue.3e
+   25  ls
+   26  cd lib
+   27  ls
+   28  cd ..
+   29  cd..
+   30  sudo apt-get update
+   31  [200~sudo apt-get install git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu nano wget~
+   32  sudo apt-get install git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu nano wget
+   33  sudo apt-get update
+   34  sudo apt-get install git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu nano wget
+   35  sudo apt-get install git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu 
+   36  sudo systemctl stop unattended-upgrades
+   37  sudo killall apt apt-get
+   38  sudo apt-get update
+   39  sudo apt-get install git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu 
+   40  cd ~
+   41  git clone https://github.com/bngu3/cs149.git
+   42  cd cs149
+   43  mkdir WS_bonus
+   44  cd WS_bonus
+   45  wget -O out.pdf https://tinyurl.com/yy94jltt
+   46  history > cmds.log
+   47  git add .
+   48  git commit -m "First commit" -a
+   49  [200~git remote set-url origin https://bngu3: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@gith
+   50  git remote set-url origin https://bngu3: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@github.com/bngu3/cs149.git
+   51  git push
+   52  sudo apt-get install git -y
+   53  git remote set-url origin https://bngu3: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@github.com/bngu3/cs149.git
+   54  git push
+   55  git add .
+   56  git remote set-url origin https://bngu3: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@github.com/bngu3/cs149.git
+   57  git push
+   58  git add .
+   59  git commit -m "initial commit"
+   60  git config --global user.email brian.cali230@gmail.com
+   61  git config --global user.name Brian Nguyen
+   62  git add .
+   63  git commit -m "initial commit"
+   64  git push
+   65  cd ~
+   66  git clone git://g.csail.mit.edu/xv6-labs-2023
+   67  cd xv6-labs-2023
+   68  make qemu
+   69  nano user/usertests.c
+   70  make qemu
+   71  make qemu-noxmake qemu-nox
+   72  make qemu-nox
+   73  make qumu
+   74  dsd
+   75  ls
+   76  make qemu
+   77  killall -9 qemu-system-riscv64
+   78  cd v6-labs-2023
+   79  cd xv6-labs-2023
+   80  make qemu
+   81  dsadsadsadaqqq
+   82  pkill -9 qemu
+   83  cd xv6-labs-2023
+   84  ./grade-lab-util sleep
+   85  git add cmds.log *.c
+   86  mkdir -p ~/cs149/WS_bonus
+   87  cp ~/xv6-labs-2023/user/sleep.c ~/cs149/WS_bonus/
+   88  cd ~/cs149/WS_bonus
+   89  git add sleep.c
+   90  git commit -m "push c file"
+   91  git push
+   92  history > worksheetB.log
